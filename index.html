@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Molly 💖</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #ffd6e8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #ff4d88;
+}
+
+button {
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    margin: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#yes {
+    background: #4CAF50;
+    color: white;
+}
+
+#no {
+    background: #ff4d4d;
+    color: white;
+    position: absolute;
+}
+
+.bunny {
+    font-size: 70px;
+    margin: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Molly… do you love me? 🥺💗</h1>
+
+    <div class="bunny" id="bunny">🐰</div>
+
+    <button id="yes">Yes 💖</button>
+    <button id="no">No 💔</button>
+</div>
+
+<script>
+let yesBtn = document.getElementById("yes");
+let noBtn = document.getElementById("no");
+let bunny = document.getElementById("bunny");
+
+let size = 1;
+
+noBtn.addEventListener("click", () => {
+    size += 0.4;
+    yesBtn.style.transform = `scale(${size})`;
+
+    noBtn.style.top = Math.random() * window.innerHeight + "px";
+    noBtn.style.left = Math.random() * window.innerWidth + "px";
+
+    bunny.innerHTML = "🐰😭💔";
+});
+
+yesBtn.addEventListener("click", () => {
+    document.body.innerHTML = `
+    <div style="text-align:center; padding:20px; background:#ffd6e8; height:100vh;">
+        <h2>YAAAY MOLLY 💖😘</h2>
+
+        <iframe width="300" height="200"
+        src="https://www.youtube.com/embed/j_UB0sP9pGQ"
+        frameborder="0" allowfullscreen></iframe>
+
+        <p style="margin-top:20px;">
+        My mother said I'm too romantic... 🎶<br>
+        Fire on Fire 💗
+        </p>
+
+        <div style="font-size:70px;">🐰😘💖</div>
+    </div>
+    `;
+});
+</script>
+
+</body>
+</html>
